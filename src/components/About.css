@@ -1,0 +1,148 @@
+/* About.css */
+.about-section {
+  padding: 5rem 0;
+}
+
+.about-container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.about-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.about-divider {
+  width: 5rem;
+  height: 0.125rem;
+  background-color: #06b6d4;
+  margin: 0 auto;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-content {
+    flex-direction: row;
+  }
+}
+
+.about-image-container {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .about-image-container {
+    width: 40%;
+  }
+}
+
+.about-placeholder {
+  background-color: #e5e7eb;
+  border: 2px dashed;
+  border-radius: 0.75rem;
+  width: 100%;
+  height: 24rem;
+}
+
+.about-text-container {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .about-text-container {
+    width: 60%;
+  }
+}
+
+.about-subtitle {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.about-cyan-text {
+  color: #06b6d4;
+}
+
+.about-purple-text {
+  color: #a855f7;
+}
+
+.about-paragraph {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-bold {
+  font-weight: 600;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .about-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.about-stat-card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.dark .about-stat-card {
+  background-color: #1f2937;
+}
+
+.about-stat-icon {
+  color: #06b6d4;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.about-stat-value {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.about-stat-label {
+  color: #6b7280;
+}
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  background-color: #0891b2;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+.about-button-icon {
+  margin-right: 0.5rem;
+}

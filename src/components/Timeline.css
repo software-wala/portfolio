@@ -1,0 +1,189 @@
+/* src/components/Timeline.css */
+
+.timeline-section {
+  padding: 5rem 0;
+  background-color: #f3f4f6;
+}
+
+.dark .timeline-section {
+  background-color: #1f2937;
+}
+
+.timeline-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.timeline-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.timeline-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.timeline-title-underline {
+  width: 5rem;
+  height: 0.25rem;
+  background-color: #06b6d4;
+  margin: 0 auto;
+}
+
+.timeline-wrapper {
+  position: relative;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 100%;
+  width: 0.125rem;
+  background-color: #06b6d4;
+  z-index: 0;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .timeline-item.left {
+    padding-right: 2rem;
+    text-align: right;
+    left: 0;
+  }
+
+  .timeline-item.right {
+    padding-left: 2rem;
+    text-align: left;
+    right: 0;
+  }
+}
+
+.timeline-item-container {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .timeline-item-container {
+    flex-direction: row;
+  }
+}
+
+.timeline-empty-space {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .timeline-empty-space {
+    display: block;
+    width: 50%;
+  }
+}
+
+.timeline-content-wrapper {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .timeline-content-wrapper {
+    width: 50%;
+  }
+}
+
+.timeline-content {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+.dark .timeline-content {
+  background-color: #374151;
+}
+
+@media (min-width: 768px) {
+  .timeline-content.right {
+    margin-right: 1.5rem;
+  }
+
+  .timeline-content.left {
+    margin-left: 1.5rem;
+  }
+}
+
+.timeline-content-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.timeline-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 9999px;
+  background-color: #e0f2fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #06b6d4;
+  margin-right: 1rem;
+}
+
+.dark .timeline-icon {
+  background-color: #164e63;
+}
+
+.timeline-date {
+  font-size: 0.875rem;
+  color: #06b6d4;
+  font-weight: 500;
+}
+
+.timeline-item-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.timeline-institution {
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.dark .timeline-institution {
+  color: #d1d5db;
+}
+
+.timeline-description {
+  color: #6b7280;
+}
+
+.dark .timeline-description {
+  color: #9ca3af;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 9999px;
+  background-color: #06b6d4;
+  border: 0.25rem solid white;
+  z-index: 20;
+}
+
+.dark .timeline-dot {
+  border-color: #1f2937;
+}
