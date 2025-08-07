@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { FiGithub, FiLinkedin, FiFacebook, FiInstagram, FiYoutube } from 'react-icons/fi';
 import Particles from './Particles';
 import './Hero.css';
-import ShishirImage from "../assets/Shishir.png";
+
 
 
 
@@ -98,7 +98,8 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
           >
             <div className="relative">
-            <img src={ShishirImage} alt="Shishir Nepal" className="hero-profile-image" />
+            <img src="/shishir.png" alt="Shishir Nepal" className="hero-profile-image" />
+
 
               
               <div className="hero-decorative-circle-1"></div>
